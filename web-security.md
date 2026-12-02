@@ -16,3 +16,4 @@ Keamanan aplikasi web: kerentanan umum, teknik eksploitasi, dan cara mitigasinya
 - [OWASP Secure Headers Project](https://owasp.org/www-project-secure-headers/) — Guidance for implementing HTTP security headers to reduce common web application risks. _(30 Oct 2026)_
 - [OWASP Mobile Top 10](https://owasp.org/www-project-mobile-top-10/) — OWASP's official list of the most critical mobile application security risks and guidance for mitigating them. _(06 Nov 2026)_
 - [Hacker101](https://www.hacker101.com/) — Free HackerOne training platform with web security lessons, videos, and hands-on capture-the-flag challenges. _(15 Nov 2026)_
+- [OWASP Secure Coding Dojo](https://owasp.org/www-project-secure-coding-dojo/) — Interactive OWASP project for practicing secure coding principles through hands-on exercises and challenges. _(02 Dec 2026)_
