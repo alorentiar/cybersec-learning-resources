@@ -8,3 +8,4 @@ Keamanan jaringan: protokol, analisis trafik, pertahanan perimeter, dan arsitekt
 - [NIST SP 800-77 Rev. 1](https://csrc.nist.gov/pubs/sp/800/77/r1/final) — Official NIST guide to planning, implementing, and maintaining IPsec VPNs for network security. _(02 Oct 2026)_
 - [Nmap Network Scanning](https://nmap.org/book/) — Official Nmap book covering network discovery, port scanning, OS detection, and security auditing techniques. _(05 Oct 2026)_
 - [Wireshark User's Guide](https://www.wireshark.org/docs/wsug_html_chunked/) — Official Wireshark documentation for capturing, filtering, and analyzing network traffic in security investigations. _(14 Oct 2026)_
+- [NIST SP 800-207 Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final) — Official NIST guide defining zero trust architecture principles and deployment models for enterprise security. _(03 Dec 2026)_
