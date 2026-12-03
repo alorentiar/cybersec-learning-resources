@@ -9,3 +9,4 @@ Keamanan jaringan: protokol, analisis trafik, pertahanan perimeter, dan arsitekt
 - [Nmap Network Scanning](https://nmap.org/book/) — Official Nmap book covering network discovery, port scanning, OS detection, and security auditing techniques. _(05 Oct 2026)_
 - [Wireshark User's Guide](https://www.wireshark.org/docs/wsug_html_chunked/) — Official Wireshark documentation for capturing, filtering, and analyzing network traffic in security investigations. _(14 Oct 2026)_
 - [NIST SP 800-207 Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final) — Official NIST guide defining zero trust architecture principles and deployment models for enterprise security. _(03 Dec 2026)_
+- [RFC 9110: HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110.html) — The IETF standard defining HTTP methods, status codes, and header fields, essential background for web and network security work. _(04 Dec 2026)_
