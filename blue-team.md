@@ -12,3 +12,4 @@ Pertahanan: SIEM, detection engineering, threat hunting, dan operasi SOC.
 - [MITRE CWE](https://cwe.mitre.org/) — Community-developed catalog of software and hardware weakness types used for secure coding and vulnerability management. _(10 Nov 2026)_
 - [SigmaHQ Sigma Rules](https://github.com/SigmaHQ/sigma) — A community repository of generic detection rules for SIEM systems, supporting threat detection and blue-team operations. _(16 Nov 2026)_
 - [CISA Cybersecurity Best Practices](https://www.cisa.gov/topics/cybersecurity-best-practices) — Official CISA guidance with practical cybersecurity best practices to help organizations reduce risk and improve resilience. _(20 Nov 2026)_
+- [SANS Reading Room Whitepapers](https://www.sans.org/white-papers/) — Searchable archive of peer-reviewed SANS whitepapers covering incident response, detection, and defensive security practice. _(05 Dec 2026)_
