@@ -13,3 +13,4 @@ Pertahanan: SIEM, detection engineering, threat hunting, dan operasi SOC.
 - [SigmaHQ Sigma Rules](https://github.com/SigmaHQ/sigma) — A community repository of generic detection rules for SIEM systems, supporting threat detection and blue-team operations. _(16 Nov 2026)_
 - [CISA Cybersecurity Best Practices](https://www.cisa.gov/topics/cybersecurity-best-practices) — Official CISA guidance with practical cybersecurity best practices to help organizations reduce risk and improve resilience. _(20 Nov 2026)_
 - [SANS Reading Room Whitepapers](https://www.sans.org/white-papers/) — Searchable archive of peer-reviewed SANS whitepapers covering incident response, detection, and defensive security practice. _(05 Dec 2026)_
+- [SANS Blog](https://www.sans.org/blog/) — Practitioner articles on detection, incident response, and defensive operations from SANS Institute instructors and researchers. _(06 Dec 2026)_
