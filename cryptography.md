@@ -8,3 +8,4 @@ Kriptografi terapan: TLS, PKI, hashing, enkripsi, dan manajemen kunci.
 - [RFC 8446: TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446.html) — Official IETF specification for TLS 1.3, covering cryptographic handshake, key exchange, and record protection. _(12 Oct 2026)_
 - [CryptoHack](https://cryptohack.org/) — Interactive cryptography learning platform with challenges and courses for practical modern cryptographic concepts. _(24 Oct 2026)_
 - [Oxford Cryptography course materials](https://www.cs.ox.ac.uk/teaching/courses/) — University course notes on cryptography, maintained by Oxford's Computer Science department for public learning. _(07 Dec 2026)_
+- [RFC 5280: Internet X.509 PKI Certificate and CRL Profile](https://www.rfc-editor.org/rfc/rfc5280) — IETF standard defining the X.509 certificate and CRL profile used for PKI and TLS certificate validation. _(09 Dec 2026)_
