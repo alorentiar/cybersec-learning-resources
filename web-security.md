@@ -18,3 +18,4 @@ Keamanan aplikasi web: kerentanan umum, teknik eksploitasi, dan cara mitigasinya
 - [Hacker101](https://www.hacker101.com/) — Free HackerOne training platform with web security lessons, videos, and hands-on capture-the-flag challenges. _(15 Nov 2026)_
 - [OWASP Secure Coding Dojo](https://owasp.org/www-project-secure-coding-dojo/) — Interactive OWASP project for practicing secure coding principles through hands-on exercises and challenges. _(02 Dec 2026)_
 - [RFC 7519: JSON Web Token (JWT)](https://www.rfc-editor.org/rfc/rfc7519) — IETF standard defining JSON Web Tokens, the compact claims format widely used for authentication and authorization in web applications. _(10 Dec 2026)_
+- [RFC 6749: The OAuth 2.0 Authorization Framework](https://www.rfc-editor.org/rfc/rfc6749) — The IETF specification defining OAuth 2.0, the standard framework for delegated authorization in web and API applications. _(11 Dec 2026)_
