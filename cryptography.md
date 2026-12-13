@@ -10,3 +10,4 @@ Kriptografi terapan: TLS, PKI, hashing, enkripsi, dan manajemen kunci.
 - [Oxford Cryptography course materials](https://www.cs.ox.ac.uk/teaching/courses/) — University course notes on cryptography, maintained by Oxford's Computer Science department for public learning. _(07 Dec 2026)_
 - [RFC 5280: Internet X.509 PKI Certificate and CRL Profile](https://www.rfc-editor.org/rfc/rfc5280) — IETF standard defining the X.509 certificate and CRL profile used for PKI and TLS certificate validation. _(09 Dec 2026)_
 - [RFC 4086: Randomness Requirements for Security](https://www.rfc-editor.org/rfc/rfc4086) — IETF BCP guidance on sources of randomness and generating unpredictable values for security-sensitive systems. _(12 Dec 2026)_
+- [RFC 8017: PKCS #1 v2.2](https://www.rfc-editor.org/rfc/rfc8017) — IETF specification of RSA cryptography primitives, encryption and signature schemes, the standard reference for implementing RSA-based security correctly. _(14 Dec 2026)_
