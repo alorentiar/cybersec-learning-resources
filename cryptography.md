@@ -15,3 +15,4 @@ Kriptografi terapan: TLS, PKI, hashing, enkripsi, dan manajemen kunci.
 - [RFC 8032: Edwards-Curve Digital Signature Algorithm (EdDSA)](https://www.rfc-editor.org/rfc/rfc8032) — The IETF specification for EdDSA signatures using Ed25519 and Ed448, covering the algorithm, encoding, and test vectors. _(16 Dec 2026)_
 - [RFC 9162: Certificate Transparency Version 2.0](https://www.rfc-editor.org/rfc/rfc9162) — IETF standard defining Certificate Transparency 2.0, the public append-only logs that detect misissued TLS certificates. _(21 Dec 2026)_
 - [RFC 5869 - HKDF](https://www.rfc-editor.org/rfc/rfc5869) — IETF specification for HKDF, a standard HMAC-based key derivation function used in TLS 1.3 and many protocols. _(23 Dec 2026)_
+- [RFC 7748: Elliptic Curves for Security](https://www.rfc-editor.org/rfc/rfc7748) — IETF specification defining the X25519 and X448 elliptic-curve Diffie-Hellman functions, widely used in TLS, SSH and modern protocols. _(24 Dec 2026)_
