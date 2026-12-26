@@ -17,3 +17,4 @@ Kriptografi terapan: TLS, PKI, hashing, enkripsi, dan manajemen kunci.
 - [RFC 5869 - HKDF](https://www.rfc-editor.org/rfc/rfc5869) — IETF specification for HKDF, a standard HMAC-based key derivation function used in TLS 1.3 and many protocols. _(23 Dec 2026)_
 - [RFC 7748: Elliptic Curves for Security](https://www.rfc-editor.org/rfc/rfc7748) — IETF specification defining the X25519 and X448 elliptic-curve Diffie-Hellman functions, widely used in TLS, SSH and modern protocols. _(24 Dec 2026)_
 - [RFC 4226: HOTP One-Time Password Algorithm](https://www.rfc-editor.org/rfc/rfc4226) — The IETF specification for HMAC-based one-time passwords, the foundation of many two-factor authentication systems. _(26 Dec 2026)_
+- [RFC 3394: AES Key Wrap Algorithm](https://www.rfc-editor.org/rfc/rfc3394) — IETF specification defining the AES Key Wrap algorithm for protecting cryptographic keys, a standard reference for key-encryption design. _(27 Dec 2026)_
